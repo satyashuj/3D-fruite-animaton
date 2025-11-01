@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(120deg, #292e49, #536976);
+  color: white;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 5rem;
+}
+
+nav h2 {
+  font-size: 1.8rem;
+}
+
+nav h2 span {
+  color: #ff5f6d;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #ff5f6d;
+}
+
+nav button {
+  background: #ff5f6d;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  transform: scale(1.1);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4rem 5rem;
+}
+
+.content {
+  max-width: 45%;
+}
+
+.content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #ff5f6d;
+}
+
+.content p {
+  line-height: 1.5;
+  font-size: 1.1rem;
+}
+
+.bottle-area {
+  position: relative;
+}
+
+.bottle {
+  width: 280px;
+  transform: rotate(-15deg);
+  transition: transform 1s ease, opacity 1s ease;
+}
+
+.fruit {
+  position: absolute;
+  width: 400px;
+  top: -100px;
+  left: -50px;
+  opacity: 0.25;
+  transform: rotate(15deg);
+  transition: transform 1s ease, opacity 1s ease;
+}
+
+.flavors {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.flavors img {
+  width: 70px;
+  opacity: 0.6;
+  cursor: pointer;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.flavors img.active {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+.flavors img:hover {
+  opacity: 1;
+  transform: scale(1.15);
+}
+
+.fade-in {
+  animation: fadeIn 1s forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
